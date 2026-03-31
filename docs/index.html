@@ -20,6 +20,8 @@
     .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
     .mini { padding: 18px; border-radius: 18px; background: #f8fafc; border: 1px solid var(--line); }
     .mini strong { display: block; margin-bottom: 6px; }
+    .section { margin-top: 18px; }
+    .section h2 { margin-bottom: 10px; font-size: 1.2rem; }
     ul { padding-left: 18px; line-height: 1.8; }
     @media (max-width: 860px) { .hero, .grid { grid-template-columns: 1fr; } }
   </style>
@@ -52,6 +54,16 @@
       <div class="mini"><strong>页面结构</strong><span class="muted">页面大小、样式、标题、目录</span></div>
       <div class="mini"><strong>表格与图片</strong><span class="muted">双宽度、页边距、图像类型、布局</span></div>
       <div class="mini"><strong>编辑流程</strong><span class="muted">解包 → 修改 XML → 打包验证</span></div>
+    </div>
+
+    <div class="section card">
+      <h2>从 skill 中导入的要点</h2>
+      <ul>
+        <li>DOCX 处理是 XML-first：先解包/生成，再编辑，最后验证。</li>
+        <li>页面大小、表格宽度、列表编号、图片类型要显式设置。</li>
+        <li>适合正式文档：报告、备忘录、信函、模板、合同草稿。</li>
+        <li>常见错误：表格宽度不匹配、分页位置错误、tracked changes 结构不合法。</li>
+      </ul>
     </div>
   </div>
 </body>
